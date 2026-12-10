@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Nacelle is a headless / composable commerce data platform that ingests, normalizes, and indexes commerce and content data (Shopify, Contentful and other CMS sources) and serves it back to headless storefronts through a single, fast GraphQL Storefront API. The company has since pivoted toward an AI personalization engine, and the headless commerce Storefront API is now a legacy / maintenance-mode product rather than an actively expanding platform.
+Nacelle is a headless/composable commerce data platform that aggregates and normalizes product, content, and commerce data from sources like Shopify and Contentful, exposing it via a fast GraphQL Storefront API. Over time the company has expanded into AI‑driven personalization, positioning its Storefront API as a legacy offering while focusing on new AI personalization tools that help merchants optimize conversions based on ad‑click signals and shopper behavior.
 
 **Areas:** Commerce · Headless Commerce · Composable Commerce · GraphQL · Content · Data Indexing
 
@@ -116,11 +116,12 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Nacelle Agentic Access](https://apis.io/agentic-access/nacelle/nacelle-agentic-access/)
 
-#### JSON Schema (12)
+#### JSON Schema (14)
 
 The data models the API reads and writes.
 
 - [AddressCreate](https://apis.io/schemas/nacelle/nacelle-address-create/)
+- [AddressUpdate](https://apis.io/schemas/nacelle/nacelle-address-update/)
 - [Credentials holds information about client credentials.](https://apis.io/schemas/nacelle/nacelle-credentials/)
 - [CredentialsRequest represents the request to create a new credentials.](https://apis.io/schemas/nacelle/nacelle-credentials-request/)
 - [FulfillmentCreate represents the details of a fulfillment.](https://apis.io/schemas/nacelle/nacelle-fulfillment-create/)
@@ -130,6 +131,7 @@ The data models the API reads and writes.
 - [MultiOrderCheckout represents the details of a multi-order/multi-cart.](https://apis.io/schemas/nacelle/nacelle-multi-order-checkout/)
 - [OrderCheckout represents the details of an order/order-checkout.](https://apis.io/schemas/nacelle/nacelle-order-checkout/)
 - [OrderItemUpdate represents the details of an order item.](https://apis.io/schemas/nacelle/nacelle-order-item-update/)
+- [PaymentUpdate contains information about an order payment.](https://apis.io/schemas/nacelle/nacelle-payment-update/)
 - [Token represents the structure of an access token.](https://apis.io/schemas/nacelle/nacelle-token/)
 - [TokenRequest represents the request to create a new token.](https://apis.io/schemas/nacelle/nacelle-token-request/)
 
@@ -144,6 +146,12 @@ Linked-data contexts for the provider's vocabulary.
 Postman and Open Collection request collections.
 
 - [Nacelle GraphQL API](https://apis.io/collections/nacelle/open-nacelle/)
+
+#### Overlays (1)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Nacelle Index Api Certification Overlay](https://apis.io/overlays/nacelle/nacelle-index-api-certification-overlay/)
 
 #### Governance rules (1)
 
@@ -166,11 +174,12 @@ The permissions the API asks for.
 
 - [Nacelle Scopes](https://apis.io/scopes/nacelle/nacelle-scopes/)
 
-#### Plans and pricing (1)
+#### Plans and pricing (2)
 
 Published plans, tiers and prices.
 
 - [Nacelle Plans Pricing](https://apis.io/plans/nacelle/nacelle-plans-pricing/)
+- [Nacelle Price Estimates](https://apis.io/plans/nacelle/nacelle-price-estimates/)
 
 #### Rate limits (1)
 
@@ -190,6 +199,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://nacelle.com/)
 - [Documentation](https://docs.nacelle.com/)
+- [Getting started](https://docs.nacelle.com/docs/getting-started)
 - [Pricing](https://nacelle.com/pricing/)
 - [Support](https://help.nacelle.com/)
 - [Compliance](https://nacelle.com/terms-and-conditions)
@@ -198,18 +208,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 48.9** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 54.9** — strong · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 78.6 |
-| Contract quality | 66.0 |
+| Contract quality | 76.2 |
 | Contract governance | 17.4 |
-| Operational transparency | 36.8 |
-| Developer ergonomics | 29.8 |
-| Access clarity | 31.6 |
+| Operational transparency | 35.7 |
+| Developer ergonomics | 34.5 |
+| Access clarity | 44.7 |
 
-**Agent readiness 24.3** — agent-aware
+**Agent readiness 30.9** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -219,8 +229,8 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | MCP Server | — |
 | Auth Clarity | negotiable (partial credit) |
 | Idempotency | — |
-| Error Semantics | derived (partial credit) |
-| OpenAPI Examples | partial |
+| Error Semantics | verified |
+| OpenAPI Examples | verified |
 | Rate Limit Signal | derived (partial credit) |
 | Event Surface Described | — |
 | Agent Skills | — |
@@ -234,6 +244,11 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | — |
 | Operation Distinctiveness | — |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 37.3** — Horizontal (data, software, accessibility, platform)
 
