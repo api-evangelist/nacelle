@@ -1,4 +1,4 @@
-# Nacelle
+# Nacelle Delta
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -68,9 +68,9 @@ Nacelle is a headless/composable commerce data platform that aggregates and norm
 
 **Areas:** Commerce · Headless Commerce · Composable Commerce · GraphQL · Content · Data Indexing
 
-## Nacelle on APIs.io
+## Nacelle Delta on APIs.io
 
-Everything profiled for Nacelle is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/nacelle/](https://apis.io/providers/nacelle/)** — or go straight to one of the APIs or properties below.
+Everything profiled for Nacelle Delta is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/nacelle/](https://apis.io/providers/nacelle/)** — or go straight to one of the APIs or properties below.
 
 ### APIs (19)
 
@@ -114,7 +114,7 @@ Model Context Protocol servers that expose the API to agents.
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Nacelle Agentic Access](https://apis.io/agentic-access/nacelle/nacelle-agentic-access/)
+- [Nacelle Delta Agentic Access](https://apis.io/agentic-access/nacelle/nacelle-agentic-access/)
 
 #### JSON Schema (14)
 
@@ -151,47 +151,47 @@ Postman and Open Collection request collections.
 
 OpenAPI overlays, including conversational phrasing for each operation.
 
-- [Nacelle Index Api Certification Overlay](https://apis.io/overlays/nacelle/nacelle-index-api-certification-overlay/)
+- [Nacelle Delta Index Api Certification Overlay](https://apis.io/overlays/nacelle/nacelle-index-api-certification-overlay/)
 
 #### Governance rules (1)
 
 Spectral rulesets for the provider's contracts.
 
-- [Nacelle API Rules](https://apis.io/rules/nacelle/nacelle-rules/)
+- [Nacelle Delta API Rules](https://apis.io/rules/nacelle/nacelle-rules/)
 
 #### Security (4)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Nacelle Authentication](https://apis.io/security/nacelle/nacelle-authentication/)
-- [Nacelle Domain Security](https://apis.io/security/nacelle/nacelle-domain-security/)
-- [Nacelle Trust Center](https://apis.io/security/nacelle/nacelle-trust-center/)
-- [Nacelle Vulnerability Disclosure](https://apis.io/security/nacelle/nacelle-vulnerability-disclosure/)
+- [Nacelle Delta Authentication](https://apis.io/security/nacelle/nacelle-authentication/)
+- [Nacelle Delta Domain Security](https://apis.io/security/nacelle/nacelle-domain-security/)
+- [Nacelle Delta Trust Center](https://apis.io/security/nacelle/nacelle-trust-center/)
+- [Nacelle Delta Vulnerability Disclosure](https://apis.io/security/nacelle/nacelle-vulnerability-disclosure/)
 
 #### OAuth scopes (1)
 
 The permissions the API asks for.
 
-- [Nacelle Scopes](https://apis.io/scopes/nacelle/nacelle-scopes/)
+- [Nacelle Delta Scopes](https://apis.io/scopes/nacelle/nacelle-scopes/)
 
 #### Plans and pricing (2)
 
 Published plans, tiers and prices.
 
-- [Nacelle Plans Pricing](https://apis.io/plans/nacelle/nacelle-plans-pricing/)
-- [Nacelle Price Estimates](https://apis.io/plans/nacelle/nacelle-price-estimates/)
+- [Nacelle Delta Plans Pricing](https://apis.io/plans/nacelle/nacelle-plans-pricing/)
+- [Nacelle Delta Price Estimates](https://apis.io/plans/nacelle/nacelle-price-estimates/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Nacelle Rate Limits](https://apis.io/rate-limits/nacelle/nacelle-rate-limits/)
+- [Nacelle Delta Rate Limits](https://apis.io/rate-limits/nacelle/nacelle-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Nacelle Finops](https://apis.io/finops/nacelle/nacelle-finops/)
+- [Nacelle Delta Finops](https://apis.io/finops/nacelle/nacelle-finops/)
 
 ## Where to find this API
 
@@ -258,7 +258,7 @@ The rubric is published at [github.com/api-evangelist/kin-score](https://github.
 
 API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
 
-The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Nacelle: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Nacelle Delta: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
 
 ## Open an issue
 
